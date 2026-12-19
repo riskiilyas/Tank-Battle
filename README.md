@@ -13,7 +13,7 @@ A top-down tank battle game built with Flutter and the [Flame](https://flame-eng
 - On-screen joystick and fire button on mobile, keyboard controls on desktop and web
 - Level selection with per-level enemy count and difficulty
 - Achievements (for example *First Blood*, *Survivor*, *Speed Demon*) and stats saved locally
-- Menu, settings, leaderboard and friends screens (UI only, see Roadmap)
+- Menu, settings, leaderboard and friends screens (the leaderboard shows sample data for now, see Roadmap)
 
 ## Controls
 
@@ -22,8 +22,8 @@ A top-down tank battle game built with Flutter and the [Flame](https://flame-eng
 | Drive forward / backward | `W` / `S` or `↑` / `↓` | Joystick |
 | Rotate left / right | `A` / `D` or `←` / `→` | Joystick |
 | Fire | `Space` | Fire button |
-| Restart after win or game over | `R` | Restart button |
-| Back to menu | `Esc` | Menu button |
+| Restart after win or game over | `R` | Not yet (go back to the menu) |
+| Back to menu | `Esc` | Menu button (top right) |
 
 ## Tech stack
 
